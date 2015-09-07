@@ -7,8 +7,8 @@ A complete sample can be found in the repository in the samples project.
     }
 
 ### Sort
-   Optional<Orange> orange = store.getOranges().sorted(getComparator()).findFirst();
-   if (orange.isPresent()) {
-      System.out.println("The cheap client bought an " + orange.get().toString());
-      store.buyOrange(orange.get());
-   }
+    Optional<Orange> orange = store.getOranges().sorted(getComparator()).findFirst();
+    if (orange.isPresent()) {
+        System.out.println("The cheap client bought an " + orange.get().toString());
+        store.buyOrange(orange.get());
+    }
