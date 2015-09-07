@@ -5,3 +5,10 @@ A complete sample can be found in the repository in the samples project.
     public IQueryable<Apple> getApples() {
         return this.fruits.filter(f -> f instanceof Apple).map(f -> (Apple)f);
     }
+
+### Sort
+   Optional<Orange> orange = store.getOranges().sorted(getComparator()).findFirst();
+   if (orange.isPresent()) {
+      System.out.println("The cheap client bought an " + orange.get().toString());
+      store.buyOrange(orange.get());
+   }
