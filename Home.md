@@ -2,6 +2,9 @@ Welcome to the JQueryable wiki! Here are some snippets...
 
 A complete sample can be found in the repository in the samples project.
 
+### Init
+    private final QueryableList<FruitProduct> fruits = Queryable.newQueryableList();
+
 ### Filter & Map
     @Override
     public IQueryable<Apple> getApples() {
